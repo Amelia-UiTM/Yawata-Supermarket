@@ -44,6 +44,7 @@ The website consists of five connected HTML5 pages with responsive desktop and m
 ---
 
 ## 5. Folder Structure
+`text
 ├── index.html              # Main landing page
 ├── pages/
 │   ├── about.html          # Supermarket profile & history
