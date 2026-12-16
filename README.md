@@ -17,10 +17,10 @@ This project is a corporate website created for Yawata Supermarket, designed to 
 ## 2. Team Members & Roles
 | Name | Student ID | Primary Responsibilities |
 | :--- | :--- | :--- |
-| AMELIA SUSANTI BINTI ABU BAKAR] | [2024227206] | Project Lead, Home Page (index.html), GitHub Management |
-| MUHAMMAD KHAIRUL IKHWAN BIN ABDULLAH] | [2024295708] | About Us (pages/about.html), Corporate Identity & Responsive CSS |
-| NURDAMIA' INSYIRAH BINTI JAAFAR] | [2024244682] | Departments (pages/departments.html) & Promotions (pages/promotions.html), Media Optimisation |
-| NUR KHAIRINA DAMIA BINTI MOHAMAD SOPIAN] | [2024237146] | Contact & Store Locator (pages/contact.html), Form Validation & Testing |
+| AMELIA SUSANTI BINTI ABU BAKAR | [2024227206] | Project Lead, Home Page (index.html), GitHub Management |
+| MUHAMMAD KHAIRUL IKHWAN BIN ABDULLAH | [2024295708] | About Us (pages/about.html), Corporate Identity & Responsive CSS |
+| NURDAMIA' INSYIRAH BINTI JAAFAR | [2024244682] | Departments (pages/departments.html) & Promotions (pages/promotions.html), Media Optimisation |
+| NUR KHAIRINA DAMIA BINTI MOHAMAD SOPIAN | [2024237146] | Contact & Store Locator (pages/contact.html), Form Validation & Testing |
 
 ---
 
