@@ -17,21 +17,22 @@ This project is a corporate website created for Yawata Supermarket, designed to 
 ## 2. Team Members & Roles
 | Name | Student ID | Primary Responsibilities |
 | :--- | :--- | :--- |
-| [AMELIA SUSANTI BINTI ABU BAKAR] | [2024227206] | Project Lead, Home Page (index.html), GitHub & Release Coordination |
+| [AMELIA SUSANTI BINTI ABU BAKAR] | [2024227206] | Project Lead, Home Page (index.html), GitHub Management |
 | [MUHAMMAD KHAIRUL IKHWAN BIN ABDULLAH] | [2024295708] | About Us (pages/about.html), Corporate Identity & Responsive CSS |
 | [NURDAMIA' INSYIRAH BINTI JAAFAR] | [2024244682] | Departments (pages/departments.html) & Promotions (pages/promotions.html), Media Optimisation |
-| [NUR KHAIRINA DAMIA BINTI MOHAMAD SOPIAN] | [2024237146] | Contact & Store Info (pages/contact.html), Form Validation, JS Enhancement & QA Testing |
+| [NUR KHAIRINA DAMIA BINTI MOHAMAD SOPIAN] | [2024237146] | Contact & Store Locator (pages/contact.html), Form Validation & Testing |
 
 ---
 
-## 3. Website Structure & Pages
+* ## 3. Website Structure & Pages
 The website consists of five connected HTML5 pages with responsive desktop and mobile layouts:
 
 * **Home (index.html):** Welcome hero banner, featured weekly highlights, quick navigation to key departments, and store operating hours.
 * **About Us (pages/about.html):** Company profile, history, vision & mission, and community commitment.
-* **Departments (pages/departments.html):** Overview of grocery sections (Fresh Produce, Halal Meat & Seafood, Bakery, Household Essentials) and customer services.
+* **Departments & Services (pages/departments.html):** Overview of grocery sections (Fresh Produce, Halal Meat & Seafood, Bakery, Household Essentials) and customer services.
 * **Promotions & News (pages/promotions.html):** Seasonal highlights, member deals, and community announcements.
 * **Contact & Store Info (pages/contact.html):** Branch location details, opening hours, and an accessible customer enquiry/feedback form.
+
 
 ---
 
@@ -44,6 +45,7 @@ The website consists of five connected HTML5 pages with responsive desktop and m
 ---
 
 ## 5. Folder Structure
+`text
 ├── index.html              # Main landing page
 ├── pages/
 │   ├── about.html          # Supermarket profile & history
